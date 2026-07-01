@@ -1,0 +1,217 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    min-height: 100vh; 
+    background: linear-gradient(#000,#000,#242425); 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    font-family: 'Economica',sans-serif; 
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+header { 
+    height: 100px; 
+    width: 100%; 
+    max-width: 500px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+header h1 { 
+    font-family: 'Bebas Neue',sans-serif; 
+    color: antiquewhite; 
+    letter-spacing: 2px; 
+    font-size: 2.5em; 
+}
+
+.screen { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100vh; 
+    opacity: 0; 
+    visibility: hidden; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    background: linear-gradient(#000,#000,#242425); 
+    transition: all 0.5s ease-in-out; 
+}
+
+.screen.active { 
+    opacity:1; 
+    visibility: visible; 
+    position: relative; 
+}
+
+.homeContent, 
+.attemptsContent, 
+.difficultyContent, 
+.gameContent { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 40px; 
+    padding: 0 20px; 
+    text-align: center; 
+}
+
+.mainButton, 
+.difficultyButton, 
+.backButton, 
+#playButton, 
+#homeButton { 
+    font-family: 'Bebas Neue',sans-serif; 
+    background-color: #000; 
+    color: antiquewhite; 
+    border: 2px solid antiquewhite; 
+    border-radius: 12px; 
+    padding: 20px 40px; 
+    font-size: 28px; 
+    cursor: pointer; 
+    letter-spacing: 2px; 
+    transition: all 0.3s ease; 
+}
+
+
+.mainButton:hover, 
+.difficultyButton:hover, 
+#playButton:hover, 
+#homeButton:hover {
+     background-color: antiquewhite; 
+     color: #000; 
+     box-shadow: 0 0 20px antiquewhite; 
+     transform: scale(1.05); 
+}
+
+.backButton {
+    padding: 12px 25px; 
+    font-size: 18px; 
+    background-color: transparent; 
+}
+
+input[type="number"] { 
+    width: 200px; 
+    padding: 15px; 
+    font-size: 2em; 
+    text-align: center; 
+    border: 3px solid antiquewhite; 
+    border-radius: 12px; 
+    background: #000; 
+    color: antiquewhite; 
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#result { 
+    color: antiquewhite; 
+    font-size: 1.4em; 
+    margin: 20px 0; 
+    min-height: 60px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+#attemptsLeft { 
+    color: antiquewhite; 
+    font-size: 1.3em; 
+    margin: 10px; 
+}
+
+#gameOver { 
+    display: none; 
+    width: 100%; 
+    background: linear-gradient(45deg,#ff6b35,#f7931e); 
+    border-radius: 12px; 
+    margin-top: 20px; 
+}
+
+#gameOverText { 
+    font-family: 'Bebas Neue',sans-serif; 
+    color: #000; 
+    font-size: 2em; 
+    text-align: center; 
+    padding: 15px; 
+}
+
+@keyframes shake { 
+    0%{transform:translateX(0);} 
+    20%{transform:translateX(-8px);} 
+    40%{transform:translateX(8px);} 
+    60%{transform:translateX(-8px);} 
+    80%{transform:translateX(8px);} 
+    100%{transform:translateX(0);} 
+}
+
+.shake { animation: shake 0.5s; }
+
+#buttonContainer { 
+    display: flex; 
+    flex-direction: row; 
+    gap: 15px; 
+    justify-content: center; 
+    margin-top: 30px; 
+}
+
+@media(max-width:480px) {
+    input[type="number"]{width:160px;font-size:1.8em;}
+    .mainButton, 
+    .difficultyButton{
+        font-size: 24px;
+        padding: 15px 30px;}
+}
+
+.difficultyContent {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 350px;
+    max-width: 90vw;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.difficultyButton {
+    padding: 5px 60px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    color: antiquewhite;
+    background-color: #000;
+    border: 2px solid antiquewhite;
+    border-radius: 10px;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.difficultyButton:hover {
+    background-color: antiquewhite;
+    color: #000;
+    box-shadow: 0 0 25px antiquewhite;
+    transform: scale(1.05);
+}
+
+.subText {
+    font-size: 0.6em;
+    font-family: 'Economica', sans-serif;
+    display: block;
+    margin-top: 5px;
+    opacity: 0.9;
+}

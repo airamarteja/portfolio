@@ -1,0 +1,481 @@
+.homePage {
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    background-image: url("https://i.pinimg.com/736x/17/e5/ee/17e5ee6beb01f15507de91654c8e7b92.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.D {
+    background-color: rgb(133, 3, 3);
+    height: 60%;
+    width: 2%;
+    align-self: center;
+}
+
+.rightD {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.leftD {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+#homeBody {
+    height: 100vh;
+    width: 96%;
+    display: flex;
+    flex-direction: row;
+}
+
+#hometext {
+    padding-left: 1em;
+    width: 50%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    justify-content: center;
+}
+
+#h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: antiquewhite;
+    letter-spacing: 1px;
+}
+
+#nameSection {
+    display: flex;
+    height: 3em;
+    gap: 5px;
+}
+
+#intro {
+    color: antiquewhite;
+    font-family: 'Economica', sans-serif;
+}
+
+#name {
+    font-family: 'Russo One', sans-serif;
+    letter-spacing: 1px;
+    font-size: 2.5em;
+    color: rgb(232, 8, 8);
+    text-shadow: 2px 2px 5px rgba(112, 0, 0, 0.6);
+}
+
+#description {
+    color: antiquewhite;
+    font-family: 'Economica', sans-serif;
+    font-weight: lighter;
+    width: 70%;
+    font-size: 1em;
+    padding-top: .5em;
+}
+
+#homePhoto {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: inherit;
+    width: 50%;
+}
+
+#profileImg {
+    height: 60%;
+    width: 60%;
+    border-radius: 50%;
+    box-shadow: 0 0 5px #000,
+                0 0 10px #000;
+    transition: transform 0.3s ease;
+    filter: brightness(97%);
+}
+
+#profileImg:hover {
+    box-shadow: 0 0 5px rgb(255, 155, 155),
+                0 0 15px rgb(255, 155, 155);
+    transform: scale(1.05);
+    filter: brightness(80%);
+}
+
+#btnSec {
+    display: flex;
+    flex-direction: column;
+    gap: 4.2em;
+    width: 10%;
+}
+
+#learnMore {
+    width: 25%;
+    border-radius: 5px;
+    border: none;
+    background-color: #c80000;
+    box-shadow: 0 0 5px #710039;
+    color: antiquewhite;
+    font-family: 'Economica', sans-serif;
+    font-size: 1em;
+    letter-spacing: 1px;
+    padding: 4px;
+    margin-top: 5px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+#learnMore:hover {
+    background-color: #710000;
+    box-shadow: 0 0 5px #710039, 
+                0 0 10px #710039;
+    transform: scale(1.05);
+}
+
+#learnMore:active {
+    background-color: #c80000;
+}
+
+#aboutMe {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-image: url("https://i.pinimg.com/1200x/14/9d/3a/149d3a7004fe62eac166ac7acd3e2e20.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#sideBar {
+    height: 100%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-right: solid 2px #790808;
+}
+
+#sideBarImg {
+    height: 14em;
+    width: 14em;
+    border-radius: 50%;
+    align-self: center;
+    margin: 10px;
+    margin-top: 30px;
+    box-shadow: 0 0 5px #710000, 
+                0 0 5px #710000;
+}
+
+#sideBarImg:hover {
+    filter: brightness(90%);
+    box-shadow: 0 0 5px #b50505, 
+                0 0 5px #b50505;
+}
+
+#sBarInfo {
+    width: 100%;
+}
+
+#namev {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #da1010;
+    text-shadow: 0 0 5px #710000;
+    padding-left: 20px;
+    font-size: 2.5em;
+}
+
+#program, 
+#school, 
+#des,
+#year, 
+#location {
+    color: antiquewhite;
+    font-family: 'Economica', sans-serif;
+    padding-left: 20px;
+    font-style: italic;
+}
+
+#program {
+    font-size: .8em;
+    padding-top: 20px;
+}
+
+#school {
+    padding-top: 20px;
+    font-style: normal;
+}
+z
+#location, 
+#year {
+    font-style: normal;
+}
+
+#mainBody {
+    width: 75%;
+    overflow: hidden;
+}
+
+#_aboutMe {
+    background: #1c1212;
+}
+
+#abBody {
+    width: 100%;
+    height: 90vh;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+#abBody::-webkit-scrollbar {
+    display: none;
+}
+
+#abtitle {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5em;
+    color: rgb(202, 0, 0);
+    text-shadow: 0 0 5px #470505,
+                 0 0 5px #470505;
+    margin-left: 15px;
+    margin-top: 15px;
+    align-self: start;
+    letter-spacing: 3px;
+}
+
+#education {
+    font-size: 2.2em;
+    margin-top: 40px;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    padding: 5px;
+    background: radial-gradient(at center, rgb(250, 215, 215),  rgb(250, 215, 215),  rgb(250, 215, 215),  rgb(250, 215, 215),  #c80000);
+    color: #710000;
+    border-radius: 10px;
+    font-weight: bolder;
+    margin-left: 30px;
+    font-size: 1.5em;
+}
+
+#abdes {
+    width: 85%;
+    text-align: justify;
+    margin-right: 20px;
+    margin-top: .7em;
+    font-family: 'Economica', sans-serif;
+    font-size: 1em;
+    color: antiquewhite;
+}
+
+.edu {
+    color: antiquewhite;
+    font-family: 'Economica', sans-serif;
+    font-size: 1.2em;
+    align-self: start;
+    margin-left: 60px;
+    font-weight: lighter;
+}
+
+#college, 
+#shs, 
+#hs {
+    margin-top: 1em;
+    font-size: 1.5em;
+    margin-left: 30px;
+    font-weight: bolder;
+}
+
+#abt {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+#linedes {
+    height: 3px;
+    width: 5%;
+    margin-left: 10px;
+    background-color: #da1010;
+}
+
+#cirdes, 
+.ecirc { 
+    height: 1em;
+    width: 1em;
+    background: radial-gradient(at center, rgb(250, 215, 215), #c80000);
+    border-radius: 50%;
+}
+
+.ec1 {
+    margin-top: -0.5em;
+    margin-left: -0.65em;
+}
+
+.ec2 {
+    margin-bottom: -0.5em;
+    margin-left: -0.65em;
+}
+
+.l {
+    height: 3px;
+    width: 10%;
+    background-color: #da1010;
+}
+
+.c {
+    margin-left: 10%;
+    margin-top: -0.5em;
+}
+
+#collegeadd, 
+#shsadd {
+    padding-bottom: 1em;
+}
+
+#edb {
+    width: 92%;
+    margin-top: 1.5em;
+    border-left: solid 0.3em #da1010;
+    height: 20em;
+}
+
+.skills {
+    width: 100%;
+    margin-top: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.technicalSkill, 
+#otherSkill {
+    width: 40%;
+    margin: 1em;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.technicalSkill:hover, 
+#otherSkill:hover {
+    transform: scale(1.05);
+    border-top: solid 3px #da1010;
+    border-bottom: solid 3px #da1010;
+}
+
+#techtitle, 
+#othertitle {
+    color: rgb(250, 215, 215);
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    width: fit-content;
+    align-self: center;
+    border-bottom: solid 2px #e26565;
+    padding-top: 0.3em;
+}
+
+.htmlSec, 
+.cssSec, 
+.jsSec, 
+.javaSec {
+    display: flex;
+    margin-left: 5px;
+    margin-right: 5px;
+    position: relative;
+    padding-bottom: 1em;
+}
+
+#html, 
+#htmlp {
+    font-family: 'Economica', sans-serif;
+    color: antiquewhite;
+    font-size: 1em;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+}
+
+#css, #cssp,
+#js, #jsp, 
+#java, #javap, 
+#skill1, #skill2, #skill3, #skill4, #skill5, #skill6 {
+    font-family: 'Economica', sans-serif;
+    color: antiquewhite;
+    font-size: 1em;
+    letter-spacing: 0.5px;
+}
+
+#htmlp, 
+#cssp,
+#jsp, 
+#javap  {
+    position: absolute;
+    right: 0px;
+    font-weight: lighter;
+}
+
+.htmlprog, 
+.prog {
+    position: absolute;
+    bottom: 10px;
+    height: 4px;
+    width: 96%;
+    border-radius: 5px;
+    background: linear-gradient(to left, red, rgb(255, 85, 23), rgb(255, 230, 0));
+}
+
+.cssprog {
+    width: 80%;
+}
+
+.jsprog {
+    width: 86%;
+}
+
+.javaprog {
+    width: 95%;
+}
+
+#skill1 {
+    padding-top: 1em;
+}
+
+.circ {
+    height: 0.5em;
+    width: 0.5em;
+    background: radial-gradient(at center, rgb(250, 215, 215), #c80000);
+    border-radius: 50%;
+}
+
+.otherskillcontent, 
+.otherskilldes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.otherskilldes {
+    padding-top: 1.4em;
+}
+
+.otherskillcon {
+    display: flex;
+    gap: 5px;
+}
+
+.c2 {
+    margin-top: 0.6em;
+}
+
+.indea {
+    margin-left: -15px;
+}
+
+.indea:hover {
+    border: none;
+    background: none;
+    transform: scale(1.01);
+}

@@ -1,0 +1,212 @@
+.contactBody {
+    min-height: 100vh;
+    background-image: url("https://i.pinimg.com/1200x/14/9d/3a/149d3a7004fe62eac166ac7acd3e2e20.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#_contact {
+    background: #1c1212;
+}
+
+.cbody {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.socialAcc {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+.a, 
+#qrdes {
+    font-family: 'Economica', sans-serif;
+    font-size: 1.3em;
+    color: antiquewhite;
+    padding-left: 1em;
+}
+
+#mno {
+    padding-top: 1em;
+}
+
+#fbname {
+    padding-bottom: 1em;
+}
+
+.circ {
+    height: 1.5em;
+    width: 1.5em;
+    background: radial-gradient(at center, rgb(250, 215, 215), #c80000);
+    border-radius: 50%;
+}
+
+.accinfo {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin-left: 1em;
+    margin-top: 1em;
+    border-left: solid 3px #da1010;
+    border-bottom: 3px solid #da1010;
+}
+
+.c1{
+    margin-left: -0.8em;
+}
+
+.c2 {
+    align-self: end;
+    margin-bottom: -0.8em;
+}
+
+#qrdes {
+    align-self: center;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+#cimg {
+    height: 14em;
+    width: 14em;
+    align-self: center;
+    border-radius: 10px;
+}
+
+.leaveMes {
+    border-left: solid 2px #710000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60%;
+}
+
+#lm {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    margin-top: 0.5em;
+    font-size: 4em;
+    line-height: 0.8em;
+    color: antiquewhite;
+}
+
+#mdes {
+    font-family: 'Economica', sans-serif;
+    font-size: 1.5em;
+    margin-top: 0px;
+    color: antiquewhite;
+}
+
+.inputcon {  
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    gap: 0.5em;
+    margin-top: 2em;
+}
+
+.input {
+    border-radius: 5px;
+    padding: 3px;
+    padding-left: 10px;
+    font-family: 'Economica', sans-serif;
+    font-size: 1.5em;
+    border: solid 1px antiquewhite;
+    background: none;
+    color: antiquewhite;
+}
+
+.messin {
+    height: 5em;
+    width: 95%;
+}
+
+.huh {
+    align-self: center;
+    height: fit-content;
+    width: 100%;
+    background-color: aqua;
+}
+
+.text{
+   border-radius: 5px;
+    padding: 10px;
+    font-family: 'Economica', sans-serif;
+    font-size: 1.5em;
+    border: solid 1px antiquewhite;
+    background: none;
+    color: antiquewhite;
+}
+
+#submit {
+    border-radius: 5px;
+    font-size: 1.5em;
+    font-family: 'Economica', sans-serif;
+    border: solid 1px antiquewhite;
+    background: none;
+    color: antiquewhite;
+    transition: transform 0.3s ease;
+    margin-bottom: 1em;
+}
+
+#submit:hover {
+    transform: scale(1.01);
+    background-color: antiquewhite;
+    color: rgb(0, 0, 0);
+    box-shadow: 0 0 5px antiquewhite;
+}
+
+#submit:active {
+    color: antiquewhite;
+    background: none;
+    border: solid 1px antiquewhite;
+}
+
+@media (max-width: 900px) {
+
+    .cbody {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .socialAcc {
+        width: 100%;
+    }
+
+    .leaveMes {
+        width: 100%;
+        margin-left: 0;
+        border-left: none;
+        margin-top: 2em;
+    }
+
+    .a, 
+    #qrdes {
+        font-size: 1em;
+    }
+
+    #fbname {
+        padding-bottom: .5em;
+    }
+
+    #cimg {
+        height: 12em;
+        width: 12em;
+    }
+
+    #lm {
+        font-size: 3em;
+    }
+
+    .messin {
+        width: 95%;
+    }
+
+    #mdes {
+        font-size: 1em;
+    }
+}

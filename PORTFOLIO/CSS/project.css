@@ -1,0 +1,277 @@
+.project {
+    min-height: 100vh;
+    background-image: url("https://i.pinimg.com/1200x/14/9d/3a/149d3a7004fe62eac166ac7acd3e2e20.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-bottom: 2em;
+}
+
+#_projects {
+    background: #1c1212;
+}
+
+.websitecon, 
+.gamescon {
+    margin-top: 2em;
+    display: flex;
+    flex-direction: row;
+}
+
+.websitetext, 
+.gametext {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: solid 2px rgb(182, 0, 0);
+    padding-left: 1em;
+    position: relative;
+}
+
+.gametext {
+    width: 19%;
+}
+
+#websiteT, 
+#gameT {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3em;
+    color: antiquewhite;
+    align-self: flex-start;
+    letter-spacing: 1px;
+    line-height: 1em;
+}
+
+#wpdes, 
+#gamedes{
+    font-family: 'Economica', sans-serif;
+    font-size: 0.9em;
+    font-style: italic;
+    width: 9em;
+    color: antiquewhite;
+    margin-top: -20px;
+    margin-left: 0px;
+    align-self: flex-start;
+
+}
+
+#gamedes {
+    margin-top: -5px;
+}
+
+.nikeweb {
+    width: 40%;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.recipeweb {
+    transition: transform 0.3s ease;
+    border-radius: 5px;
+    width: 40%;
+}
+
+.nikeweb:hover, 
+.recipeweb:hover,
+.jackenpoy:hover, 
+.ngg:hover, 
+.slotmachine:hover {
+    transform: scale(1.01);
+    border-top: solid 3px #c80000;
+    border-bottom: solid 3px #c80000;
+}
+
+.jackenpoy, 
+.ngg, 
+.slotmachine {
+    width: 27%;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.circ {
+    height: 1.5em;
+    width: 1.5em;
+    background: radial-gradient(at center, rgb(250, 215, 215), #c80000);
+    border-radius: 50%;
+    align-self: flex-end;
+    margin-right: -0.8em;
+    z-index: 1;
+}
+
+.c1 {
+    position: absolute;
+    top: -5px;
+}
+
+.c2 {
+    position: absolute;
+    bottom: -5px;
+}
+
+.nikeimg, 
+.recipeimg, 
+#jpimg, 
+#nggimg, 
+#slotimg {
+    height: 10em;
+    width: 90%;
+    margin: 5%;
+    border-radius: 5px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+    margin-bottom: 0.5em;
+}
+
+.nikeimg:hover, 
+.recipeimg:hover,
+#jpimg:hover, 
+#nggimg:hover, 
+#slotimg:hover {
+    transform: scale(1.04);
+    filter: brightness(90);
+}
+
+#nikeT, 
+#recipeT, 
+#jpname, 
+#nggname, 
+#slotname {
+    margin-left: 5%;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3em;
+    margin-top: 0px;
+    letter-spacing: 1px;
+    color: antiquewhite;
+    line-height: 1em;
+}
+
+#niked, 
+#reciped, 
+#jpd, 
+#nggd, 
+#slotd {
+    font-family: 'Economica', sans-serif;
+    font-size: 0.9em;
+    font-weight: lighter;
+    margin-left: 5%;
+    margin-right: 5%;
+    color: antiquewhite;
+}
+
+.visit {
+    background: none;
+    color: antiquewhite;
+    margin-bottom: 1em;
+    margin-left: 5%;
+    border-radius: 5px;
+    padding-bottom: 5px;
+    border: solid 1px antiquewhite;
+    margin-top: 0.5em;
+}
+
+.ptitle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#title {
+    margin-top: 0.5em;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5em;
+    line-height: 0.5em;
+    color: antiquewhite;
+}
+
+#titledes{
+    font-family: 'Economica', sans-serif;
+    margin-top: 1em;
+    color: antiquewhite;
+    width: 60%;
+    text-align: center;
+    font-weight: lighter;
+    padding-bottom: 2em;
+}
+
+@media (max-width: 900px) {
+    .project {
+        overflow: hidden;
+    }
+
+    .websitecon,
+    .gamescon {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5em;
+    }
+
+    .websitetext,
+    .gametext {
+        width: 90%;
+        border-right: none;
+        border-bottom: solid 2px rgb(182, 0, 0);
+        padding-bottom: 1em;
+        align-items: flex-start;
+    }
+
+    #websiteT,
+    #gameT {
+        font-size: 2em;
+    }
+
+    #wpdes,
+    #gamedes {
+        font-size: 0.8em;
+        width: 100%;
+        margin-top: 0.2em;
+    }
+
+    .nikeweb,
+    .recipeweb,
+    .jackenpoy,
+    .ngg,
+    .slotmachine {
+        width: 90%;
+    }
+
+    #nikeT,
+    #recipeT,
+    #jpname,
+    #nggname,
+    #slotname {
+        font-size: 2em;
+    }
+
+    #niked,
+    #reciped,
+    #jpd,
+    #nggd,
+    #slotd {
+        font-size: 0.8em;
+    }
+
+    #title {
+        font-size: 3em;
+        text-align: center;
+    }
+
+    #titledes {
+        width: 90%;
+        font-size: 0.9em;
+    }
+
+    .nikeimg,
+    .recipeimg,
+    #jpimg,
+    #nggimg,
+    #slotimg {
+        height: 10em;
+    }
+
+}

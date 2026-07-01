@@ -1,0 +1,140 @@
+@media (max-width: 900px) {
+    #homeBody {
+        flex-direction: column;
+        position: relative;
+    }
+    
+    #hometext {
+        width: 90%;
+        height: 55%;
+        position: absolute;
+        bottom: 0px;
+        justify-content: flex-start;
+    }
+
+    #nameSection {
+        font-size: 0.55em;
+    }
+
+    #description {
+        font-size: 0.8em;
+        width: 80%;
+    }
+
+    #homePhoto {
+        position: absolute;
+        top: 12px;
+        align-self: center;
+        align-items: flex-start;
+        height: 60%;
+        width: 60%;
+    }
+ 
+    #profileImg {
+        height: 70%;
+        width: 70%;
+    }
+    
+    #btnSec {
+        display: none;
+    }
+
+    #learnMore {
+        font-size: 0.6em;
+    }
+
+    #aboutMe {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    #sideBar {
+        width: 100%;
+        height: 30%;
+        flex-direction: row;
+        border: none;
+    }
+
+    #sideBarImg {
+        height: 8em;
+        width: 8em;
+        margin-left: 1em;
+    }
+
+    #namev {
+        margin-top: 1em;
+        font-size: 1.5em;
+        padding-left: 0px;
+    }
+
+    #program, 
+    #school, 
+    #des,
+    #year, 
+    #location {
+        font-size: 0.8em;
+        padding-left: 0px;
+    }
+
+    #program {
+    font-size: .7em;
+    padding-top: 10px;
+    }
+
+    #school {
+        padding-top: 10px;
+    }
+
+    header{
+        height: 2em;
+    }
+
+    a{
+        font-size: 1em;
+    }
+
+    #mainBody {
+        width: 100%;
+    }
+
+    #abtitle {
+        font-size: 2em;
+        margin-top: 10px;
+    }
+
+    #abdes {
+        font-size: 0.8em;
+        margin-top: 0px;
+    }
+
+    #education {
+        font-size: 1em;
+        margin-top: 10px;
+    }
+
+    .edu {
+        font-size: 0.9em;
+    }
+
+    #college, 
+    #shs, 
+    #hs {
+        margin-top: 0px;
+        font-size: 1em;
+        margin-left: 30px;
+        font-weight: bolder;
+    }
+
+    #abBody {
+        height: 60vh;
+    }
+
+    .skills {
+        flex-direction: column;
+    }
+
+    .technicalSkill, 
+    #otherSkill {
+        width: 90%;
+    }
+}

@@ -1,0 +1,127 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Economica', sans-serif;
+    background: linear-gradient(#000000, #000000, #242425);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+}
+
+header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.container {
+    background: #1b1b1b;
+    padding: 30px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(250, 235, 215, 0.2);
+    transition: transform 0.3s ease;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    20% { transform: translateX(-10px); }
+    40% { transform: translateX(10px); }
+    60% { transform: translateX(-10px); }
+    80% { transform: translateX(10px); }
+    100% { transform: translateX(0); }
+}
+
+.shake { 
+    animation: shake 0.5s; 
+}
+
+.screen { 
+    display: none; 
+}
+
+.screen.active { 
+    display: block;
+}
+
+.slots {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.slot {
+    width: 90px;
+    height: 90px;
+    background-color: #000;
+    border: 2px solid antiquewhite;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    transition: all 0.3s ease;
+}
+
+button {
+    padding: 18px 35px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: antiquewhite;
+    background-color: #000;
+    border: 2px solid antiquewhite;
+    border-radius: 15px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: antiquewhite;
+    color: #000;
+    box-shadow: 0 0 25px antiquewhite;
+    transform: translateY(-3px);
+}
+
+.stats {
+    margin-top: 15px;
+    font-size: 1.2em;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+    
+.result {
+    margin-top: 15px;
+    font-size: 1.3em;
+    min-height: 50px;
+}
+
+@media(max-width:480px){
+    .slot { 
+        width: 70px; 
+        height: 70px; 
+        font-size: 40px; 
+    }
+
+    button { 
+        font-size: 18px; 
+        padding: 15px 25px; 
+    }
+
+    .stats { 
+        font-size: 1em; 
+        gap: 10px; 
+    }
+}

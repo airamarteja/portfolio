@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JACK EN POY</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Economica:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"> 
+    
+    <link rel="stylesheet" href="JackEnPoy.css">
+</head>
+<body>
+    <section id="homeScreen" class="screen active">
+        <header id="gameHeader">
+            <img src="IMAGES/JackEnPoyLogo.png" alt="">
+            <h1>JACK EN POY</h1>
+        </header>
+        
+        <div class="home-content">
+            <button id="startGameButton" class="main-button">START GAME</button>
+        </div>
+    </section>
+
+    <section id="goalSelection" class="screen">
+        <header id="gameHeader">
+            <img src="IMAGES/JackEnPoyLogo.png" alt="">
+            <h1>JACK EN POY</h1>
+        </header>
+        
+        <div class="goal-content">
+            <h2 class="goal-title">CHOOSE YOUR GOAL</h2>
+            <p class="goal-subtitle">First to reach the goal wins!</p>
+            
+            <div class="goal-options">
+                <button class="goal-button" data-goal="3">FIRST TO 3</button>
+                <button class="goal-button" data-goal="5">FIRST TO 5</button>
+                <button class="goal-button" data-goal="10">FIRST TO 10</button>
+            </div>
+            
+            <button id="backToHomeButton" class="back-button">← BACK</button>
+        </div>
+    </section>
+
+    <section id="gameContainer" class="screen">
+        <header id="gameHeader">
+            <img src="IMAGES/JackEnPoyLogo.png" alt="">
+            <h1>JACK EN POY</h1>
+        </header>
+
+        <main>
+            <section id="vsComputer">
+                <button id="ResetButton">Reset</button>
+
+                <section id="computerChoice">
+                    <div id="computerRock">
+                        <img src="IMAGES/ComputerRock.png" alt="Rock" class="JackEnPoy">
+                    </div>
+                    <div id="computerPaper">
+                        <img src="IMAGES/ComputerPaper.png" alt="Paper" class="JackEnPoy">
+                    </div>
+                    <div id="computerScissors">
+                        <img src="IMAGES/ComputerScissors.png" alt="Scissors" class="JackEnPoy">
+                    </div>
+                </section>
+
+                <p id="result">Choose your move!</p>
+
+                <section id="userChoice">
+                    <section id="choiceForm">
+                        <label class="choiceButton">
+                            <input type="radio" name="userMove" id="rockChoice" value="rock">
+                            <img src="IMAGES/ComputerRock.png" alt="Rock" class="JackEnPoy playerImg">
+                        </label>
+                        <label class="choiceButton">
+                            <input type="radio" name="userMove" id="paperChoice" value="paper">
+                            <img src="IMAGES/ComputerPaper.png" alt="Paper" class="JackEnPoy playerImg">
+                        </label>
+                        <label class="choiceButton">
+                            <input type="radio" name="userMove" id="scissorsChoice" value="scissors">
+                            <img src="IMAGES/ComputerScissors.png" alt="Scissors" class="JackEnPoy playerImg">
+                        </label>
+                    </section>
+
+                    <section id="buttonCon">
+                        <button type="button" id="homeButton">Home</button>
+                        <button type="button" id="playButton">Play</button>
+                        <button type="button" id="continueButton">Continue</button>
+                    </section>
+                </section>
+
+                <section class="score">
+                    <p id="playerScore">Player Score: 0</p>
+                    <p id="computerScore">Computer Score: 0</p>
+                    <p id="goalDisplay" class="goal-display"></p>
+                </section>
+
+                <section id="gameOver">
+                    <h1 id="gameOverText">Game Over</h1>
+                </section>
+            </section>
+        </main>
+    </section>
+
+    <script src="JackEnPoy.js"></script>
+</body>
+</html>
